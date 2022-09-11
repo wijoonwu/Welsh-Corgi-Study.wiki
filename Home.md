@@ -1,5 +1,7 @@
 Welcome to the Welsh-Corgi-Study wiki!
 
+> 주말 오전 10시부터 12시, 토요일은 코딩 테스트, 일요일은 기술 면접을 준비하는 스터디.
+
 
 ## Study Rule
 
