@@ -45,7 +45,7 @@ Output: [3,4,6,16,17]
 hello~~
 ```
 
-## commentary
+## Commentary
 
 코드 풀이를 간략히 적으시오.
 
